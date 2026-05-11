@@ -21,15 +21,15 @@ Sistema completo e funcional para gestão de bibliotecas, desenvolvido em Python
 ## 📂 Estrutura do Projeto
 
 
-## ▶️ Como Executar
+ ▶️ Como Executar
 ```bash
 python Sistema_Biblioteca.py
 
 
-## 📌 Regras de Negócio
+ 📌 Regras de Negócio
 - Um item só pode ser emprestado se estiver disponível
 - Não é possível devolver o que não está emprestado
 - Validação completa dos dados
 
 ---
-**Desenvolvido por [MS-prog-964](https://github.com/MS-prog-964)**
+Desenvolvido por [MS-prog-964](https://github.com/MS-prog-964)**
